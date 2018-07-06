@@ -4,6 +4,12 @@ $ sqlite3
 
 I'm in.
 
+Import db:
+```
+sqlite> .open $DATABASE_NAME_HERE
+sqlite> .open database.db
+```
+
 
 ### Useful formatting
 
